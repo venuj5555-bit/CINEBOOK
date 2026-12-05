@@ -1,0 +1,430 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101014;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #18181f;
+    border-bottom: 1px solid #303039;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #ff3545;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.navbar a:hover {
+    color: #ff3545;
+}
+
+/* HERO */
+.hero {
+    min-height: 380px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #101014 10%, rgba(16,16,20,.75), rgba(16,16,20,.3)),
+    url("https://www.kerala9.com/wp-content/uploads/2022/04/kgf-chapter-2-photos-hd-011.jpg");
+    background-size: cover;
+    background-position: center 35%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #ff3545;
+    padding: 13px 25px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: #d91f30;
+}
+
+/* MOVIES SECTION */
+.movies-section {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #999;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.movie-card {
+    background: #1c1c24;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #303039;
+    transition: .3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff3545;
+}
+
+/* COMPLETE MOVIE POSTER */
+.movie-poster {
+    width: 100%;
+    height: 480px;
+    object-fit: contain;
+    display: block;
+    background: #101014;
+    padding: 5px;
+}
+
+.poster-fallback {
+    height: 480px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    background: linear-gradient(145deg, #38151b, #17171d);
+}
+
+.movie-details {
+    padding: 20px;
+}
+
+.movie-details h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.movie-details p {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.movie-details button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #ff3545;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.movie-details button:hover {
+    background: #d91f30;
+}
+
+/* BOOKING SECTION */
+.booking-section {
+    padding: 65px 8%;
+    background: #17171e;
+}
+
+.booking-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.booking-section > p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: #22222a;
+    border: 1px solid #363640;
+    border-radius: 14px;
+}
+
+label {
+    display: block;
+    margin: 18px 0 9px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 7px;
+    border: 1px solid #484852;
+    background: #121216;
+    color: white;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 1px solid #ff3545;
+}
+
+.booking-form h3 {
+    margin: 30px 0 18px;
+}
+
+/* CINEMA SCREEN */
+.screen {
+    width: 80%;
+    margin: 35px auto;
+    padding: 12px;
+    text-align: center;
+    color: #222;
+    font-weight: bold;
+    background: #eee;
+    border-radius: 50% 50% 8px 8px;
+    box-shadow: 0 8px 25px rgba(255,255,255,.2);
+}
+
+/* SEAT LAYOUT */
+.seat-container {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 13px;
+    max-width: 540px;
+    margin: 30px auto;
+}
+
+.seat {
+    height: 35px;
+    border: none;
+    border-radius: 8px 8px 4px 4px;
+    background: #25b879;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.seat:hover:not(.occupied) {
+    transform: scale(1.12);
+}
+
+.seat.selected {
+    background: #2787ed;
+}
+
+.seat.occupied {
+    background: #e04462;
+    cursor: not-allowed;
+}
+
+/* SEAT LEGEND */
+.seat-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 25px 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-box {
+    width: 15px;
+    height: 15px;
+    border-radius: 4px;
+}
+
+.available-box {
+    background: #25b879;
+}
+
+.occupied-box {
+    background: #e04462;
+}
+
+.selected-box {
+    background: #2787ed;
+}
+
+/* BOOKING SUMMARY */
+.booking-summary {
+    background: #17171e;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+.booking-summary strong {
+    color: #ff5966;
+}
+
+/* CONFIRM BUTTON */
+.confirm-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #ff3545;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.confirm-btn:hover {
+    background: #d91f30;
+}
+
+#confirmation-message {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #45d69a;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: #101014;
+    color: #999;
+}
+
+footer h2 {
+    color: #ff3545;
+    margin-bottom: 10px;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 900px) {
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar ul {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .movies-section,
+    .booking-section {
+        padding: 40px 5%;
+    }
+
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-poster {
+        height: 480px;
+    }
+
+    .seat-container {
+        gap: 7px;
+    }
+
+    .seat {
+        height: 30px;
+        font-size: 10px;
+    }
+
+    .booking-form {
+        padding: 18px;
+    }
+}

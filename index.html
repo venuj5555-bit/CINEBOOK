@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEBOOK | Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">CINEBOOK</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#movies">Movies</a></li>
+            <li><a href="#booking">Book Tickets</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Lights. Camera. Action!</h1>
+            <p>Discover your favourite movies and book your seats in just a few clicks.</p>
+            <a href="#movies" class="hero-btn">Explore Movies</a>
+        </div>
+    </section>
+
+    <!-- MOVIES SECTION -->
+    <section class="movies-section" id="movies">
+        <div class="section-heading">
+            <h2>Now Showing</h2>
+            <p>Book your favourite movie today</p>
+        </div>
+
+        <div class="movie-container">
+
+            <!-- KGF 2 -->
+            <div class="movie-card">
+                <img class="movie-poster"
+                src="https://m.media-amazon.com/images/S/pv-target-images/ef222e4c367082c8f94315fbf5b62d350547c5e2589a97f12d5414979c64a9fc.jpg"
+                alt="KGF Chapter 2"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <div class="poster-fallback">KGF CHAPTER 2</div>
+
+                <div class="movie-details">
+                    <h3>KGF Chapter 2</h3>
+                    <p>Action | Drama | Crime | Thriller</p>
+                    <p>Duration: 2h 48m</p>
+                    <button onclick="selectMovie('KGF Chapter 2')">Book Tickets</button>
+                </div>
+            </div>
+
+            <!-- TOXIC -->
+            <div class="movie-card">
+                <img class="movie-poster"
+                src="https://cdn.sacnilk.com/image/movie/2026/7423.jpg"
+                alt="Toxic"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <div class="poster-fallback">TOXIC</div>
+
+                <div class="movie-details">
+                    <h3>Toxic</h3>
+                    <p> Action | Crime | Drama | Psychological Thriller </p>
+                    <p>Duration: 3h 14m</p>
+                    <button onclick="selectMovie('Toxic')">Book Tickets</button>
+                </div>
+            </div>
+
+            <!-- RAMAYANA -->
+            <div class="movie-card">
+                <img class="movie-poster"
+                src="https://pbs.twimg.com/media/HWkq2Lya0AETDGN?format=jpg&name=large"
+                alt="Ramayana Part 1"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <div class="poster-fallback">RAMAYANA PART 1</div>
+
+                <div class="movie-details">
+                    <h3>Ramayana Part 1</h3>
+                    <p>Action | Drama | Epic | Mythology</p>
+                    <p>Duration: 3h 15m</p>
+                    <button onclick="selectMovie('Ramayana Part 1')">Book Tickets</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="booking-section" id="booking">
+        <h2>Book Your Tickets</h2>
+        <p>Select your movie, showtime and preferred seats.</p>
+
+        <div class="booking-form">
+
+            <label for="movie">Select Movie</label>
+            <select id="movie">
+                <option value="">-- Choose Movie --</option>
+                <option value="KGF Chapter 2">KGF Chapter 2</option>
+                <option value="Toxic">Toxic</option>
+                <option value="Ramayana Part 1">Ramayana Part 1</option>
+            </select>
+
+            <label for="date">Select Date</label>
+            <input type="date" id="date">
+
+            <label for="time">Select Showtime</label>
+            <select id="time">
+                <option value="">-- Choose Showtime --</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+            </select>
+
+            <h3>Select Your Seats</h3>
+
+            <div class="screen">SCREEN THIS WAY</div>
+
+            <div id="seat-container" class="seat-container"></div>
+
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <span class="legend-box available-box"></span> Available
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box occupied-box"></span> Occupied
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box selected-box"></span> Selected
+                </div>
+            </div>
+
+            <div class="booking-summary">
+                <p>Selected Seats: <strong id="selected-count">0</strong></p>
+                <p>Ticket Price: ₹150 per seat</p>
+                <p>Total Amount: <strong>₹<span id="total">0</span></strong></p>
+            </div>
+
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name" placeholder="Enter your name">
+
+            <button class="confirm-btn" onclick="confirmBooking()">
+                Confirm Booking
+            </button>
+
+            <div id="confirmation-message"></div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>CINEBOOK</h2>
+        <p>Your Movie. Your Experience. Your Tickets.</p>
+        <p>© 2026 CINEBOOK. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
